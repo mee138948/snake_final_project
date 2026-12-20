@@ -1,5 +1,8 @@
 #ifndef GAME_H
 #define GAME_H
+#define normal_speed 0.1f
+#define acc_speed 0.16f
+
 
 #include <stdbool.h>
 
